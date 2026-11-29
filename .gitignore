@@ -4,3 +4,6 @@ CLAUDE.md
 .mirror/
 *.log
 .DS_Store
+
+# Effektkilder: avhengigheter hentes med npm install
+fx-src/node_modules/
