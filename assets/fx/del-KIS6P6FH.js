@@ -1,0 +1,1 @@
+function c(t,i){if(document.getElementById(t))return;let e=document.createElement("style");e.id=t,e.textContent=i,document.head.appendChild(e)}function d(t,i){let e=!1,s=null,o=()=>{let n=e&&!document.hidden;n!==s&&(s=n,i(n))};new IntersectionObserver(n=>{e=n[0].isIntersecting,o()}).observe(t),document.addEventListener("visibilitychange",o)}export{c as a,d as b};
