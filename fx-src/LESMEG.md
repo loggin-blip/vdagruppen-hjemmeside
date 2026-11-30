@@ -18,5 +18,8 @@ Bygg på nytt etter endringer:
 `stbn.bin` er støyteksturen skyene trenger. Den følger ikke med npm-pakken og er hentet fra
 three-geospatial på GitHub (`packages/core/assets/stbn.bin`).
 
+Himmelen følger sola over Oslo i sanntid: lyst om dagen, rødlig ved solnedgang, mørk og navy om
+kvelden og natta. Legg `?fxtid=2026-06-21T05:00:00Z` på adressen for å se et annet tidspunkt.
+
 Effektene lastes bare på PC med mus, etter at siden er ferdig lastet. De er av på mobil,
 ved «reduser bevegelse» og ved datasparing. Alle bibliotekene har MIT-lisens.

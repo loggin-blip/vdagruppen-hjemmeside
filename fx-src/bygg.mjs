@@ -29,6 +29,7 @@ await build({
 
 for (const n of ['local_weather.png', 'shape.bin', 'shape_detail.bin', 'turbulence.png'])
   await copyFile('node_modules/@takram/three-clouds/assets/' + n, `${ut}/himmel/${n}`);
+await copyFile('node_modules/@takram/three-atmosphere/assets/stars.bin', ut + '/himmel/stars.bin');
 if (!existsSync('stbn.bin')) throw new Error('Mangler stbn.bin, se LESMEG.md');
 await copyFile('stbn.bin', ut + '/himmel/stbn.bin');
 
